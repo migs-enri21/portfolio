@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A job-finding and skill-building platform designed around job seekers, employers, and administrators.">
+  <title>Pathfinder | Miguel Enrico B. Cardenas</title>
+  <script>
+    try {
+      const theme = localStorage.getItem('portfolio-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../index.html" aria-label="Miguel Enrico B. Cardenas home"><span class="brand-mark" aria-hidden="true">MEC</span><span>Miguel Enrico Cardenas</span></a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../projects.html" class="current" aria-current="location">Projects</a><a href="../contact.html">Contact</a></nav>
+      <div class="header-tools">
+        <button class="icon-button" type="button" id="theme-toggle" aria-label="Switch color theme" hidden><span aria-hidden="true">&#9790;</span></button>
+        <button class="icon-button menu-button" type="button" id="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" hidden><span aria-hidden="true">&#9776;</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+
+    <article class="case-study slate">
+      <header class="page-intro">
+        <a class="back-link" href="../projects.html">Back to Projects</a>
+        <h1>Pathfinder</h1><p>A job-finding and skill-building platform designed around job seekers, employers, and administrators.</p>
+        <dl class="metadata"><div><dt>Project type</dt><dd>Academic team project (software engineering)</dd></div><div><dt>My role</dt><dd>Frontend, database setup, and system design documentation</dd></div></dl>
+      </header>
+      <div class="case-body">
+        <section><h2>Project overview</h2><p>Pathfinder is a job-finding and skill-building platform designed to support interactions between job seekers and employers. The system design includes Job Seeker, Employer, and Administrator roles.</p></section>
+        <section><h2>Purpose</h2><p>Design a platform that serves job seekers and employers while accounting for the administrative role.</p></section>
+        <section><h2>Technologies used</h2><ul class="tags"><li>SQL</li><li>Git</li><li>GitHub</li></ul></section>
+        <section><h2>Main system features</h2><ul class="detail-list"><li>Job-finding and skill-building workflows in the system design</li><li>Distinct Job Seeker, Employer, and Administrator roles</li></ul></section>
+        <section class="contributions panel"><h2>My contributions</h2><h3>Development and design</h3><ul class="detail-list"><li>Contributed to frontend development, SQL database setup, and the backend database connection.</li><li>Worked on software engineering design documentation and UML class diagrams.</li><li>Collaborated using Git and GitHub.</li></ul></section>
+        <section><h2>Technical highlights</h2><ul class="detail-list"><li>Relational database design and backend database connectivity supported the application work.</li><li>Frontend development and UML documentation helped describe how the system’s roles and components fit together.</li><li>Git and GitHub supported collaboration and version control.</li></ul></section>
+        <section>
+          <h2>Screenshots</h2>
+          <div class="shot-grid">
+            <figure>
+              <div class="media" data-image="../assets/images/pathfinder/application-interface.png" data-alt="Pathfinder landing page with job search, SkillBuild, and the employer portal"><span class="media-placeholder">Landing page<small>Image unavailable</small></span></div>
+              <figcaption>Landing page</figcaption>
+            </figure>
+            <figure>
+              <div class="media" data-image="../assets/images/pathfinder/employer-dashboard.png" data-alt="Demo employer dashboard showing job posts, applicants, and skill lessons"><span class="media-placeholder">Employer dashboard<small>Image unavailable</small></span></div>
+              <figcaption>Employer dashboard</figcaption>
+            </figure>
+            <figure>
+              <div class="media" data-image="../assets/images/pathfinder/job-seeker-dashboard.png" data-alt="Demo job seeker dashboard with application totals and example job postings"><span class="media-placeholder">Job seeker dashboard<small>Image unavailable</small></span></div>
+              <figcaption>Job seeker dashboard</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section><h2>Learning outcomes</h2><p>I practiced connecting a relational database to an application and using UML class diagrams to document a team’s system design.</p></section>
+        <section>
+          <h2>Source code</h2>
+          <p>My teammate Kim Montano created the team repository.</p>
+          <p><a class="button" href="https://github.com/KheyMon/SE-PathFinders">View team repository on GitHub</a></p>
+        </section>
+        <a class="button" href="../projects.html">Back to Projects</a>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Miguel Enrico B. Cardenas</strong><p>© 2026 · Cebu City, Philippines</p></div>
+      <nav aria-label="Footer navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../projects.html">Projects</a><a href="../contact.html">Contact</a></nav>
+      <div class="footer-links"><a href="https://github.com/migs-enri21">GitHub</a><a href="mailto:miguelenrico.cardenas21@gmail.com">Email</a></div>
+    </div>
+  </footer>
+</body>
+</html>

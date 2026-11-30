@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse four academic team projects by Miguel Enrico Cardenas and see his individual contributions.">
+  <title>Projects | Miguel Enrico B. Cardenas</title>
+  <script>
+    try {
+      const theme = localStorage.getItem('portfolio-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Miguel Enrico B. Cardenas home"><span class="brand-mark" aria-hidden="true">MEC</span><span>Miguel Enrico Cardenas</span></a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" class="current" aria-current="page">Projects</a><a href="contact.html">Contact</a></nav>
+      <div class="header-tools">
+        <button class="icon-button" type="button" id="theme-toggle" aria-label="Switch color theme" hidden><span aria-hidden="true">&#9790;</span></button>
+        <button class="icon-button menu-button" type="button" id="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" hidden><span aria-hidden="true">&#9776;</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+
+    <header class="page-intro"><h1>Projects</h1><p>Four academic team projects covering web applications, mapping, API integration, and database design.</p></header>
+    <section class="section"><h2 class="visually-hidden">Project gallery</h2><div class="project-grid">    <article class="project-card blue">
+      <div class="media " data-image="assets/images/performhub/landing-page.png" data-alt="PerformHub landing page for performer discovery and booking"><span class="media-placeholder">PerformHub screenshot<small>Image pending</small></span></div>
+      <div class="card-content">
+        <div class="card-heading"><h3>PerformHub</h3><span class="status">Ongoing</span></div>
+        <p class="project-type">Academic team project (capstone)</p>
+        <p>A platform for event organizers to discover performers, manage events, and coordinate bookings.</p><p class="card-role"><strong>My role</strong><br>Organizer Module Developer and Chapter 2 Documentation Contributor</p>
+        <ul class="tags"><li>Laravel</li><li>PHP</li><li>JavaScript</li><li>Bootstrap</li><li>PostgreSQL</li><li>Supabase</li><li>Supabase Storage</li><li>Git</li><li>GitHub</li><li>Vite</li></ul>
+        <a class="button project-link" href="projects/performhub.html" aria-label="View PerformHub project">View Project</a>
+      </div>
+    </article>
+    <article class="project-card amber">
+      <div class="media " data-image="assets/images/devfood/menu-editor.png" data-alt="DevFood Menu Editor with menu items, prices, and stock controls"><span class="media-placeholder">DevFood screenshot<small>Image pending</small></span></div>
+      <div class="card-content">
+        <div class="card-heading"><h3>DevFood</h3><span class="status">Completed</span></div>
+        <p class="project-type">Academic team project · Alliance 1 and Alliance 2</p>
+        <p>A food ordering and management app that grew from a React frontend into a full-stack application.</p><p class="card-role"><strong>My role</strong><br>Admin Module Developer</p>
+        <ul class="tags"><li>React</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Vite</li><li>C#</li><li>ASP.NET Core</li><li>REST APIs</li><li>Git</li><li>GitHub</li></ul>
+        <a class="button project-link" href="projects/devfood.html" aria-label="View DevFood project">View Project</a>
+      </div>
+    </article>
+    <article class="project-card green">
+      <div class="media " data-image="assets/images/jeepney-finder/route-map.png" data-alt="Jeepney Finder map with a route from SM City Cebu to Ayala Center Cebu and an estimated fare"><span class="media-placeholder">Jeepney Finder screenshot<small>Image pending</small></span></div>
+      <div class="card-content">
+        <div class="card-heading"><h3>Jeepney Finder</h3></div>
+        <p class="project-type">Academic team project (web application)</p>
+        <p>An interactive map for looking up jeepney routes, locations, and fares.</p><p class="card-role"><strong>My role</strong><br>Frontend development and Mapbox integration</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Mapbox</li></ul>
+        <a class="button project-link" href="projects/jeepney-finder.html" aria-label="View Jeepney Finder project">View Project</a>
+      </div>
+    </article>
+    <article class="project-card slate">
+      <div class="media " data-image="assets/images/pathfinder/application-interface.png" data-alt="Pathfinder landing page with job search, SkillBuild, and the employer portal"><span class="media-placeholder">Pathfinder screenshot<small>Image pending</small></span></div>
+      <div class="card-content">
+        <div class="card-heading"><h3>Pathfinder</h3></div>
+        <p class="project-type">Academic team project (software engineering)</p>
+        <p>A job-finding and skill-building platform designed around job seekers, employers, and administrators.</p><p class="card-role"><strong>My role</strong><br>Frontend, database setup, and system design documentation</p>
+        <ul class="tags"><li>SQL</li><li>Git</li><li>GitHub</li></ul>
+        <a class="button project-link" href="projects/pathfinder.html" aria-label="View Pathfinder project">View Project</a>
+      </div>
+    </article></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Miguel Enrico B. Cardenas</strong><p>© 2026 · Cebu City, Philippines</p></div>
+      <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></nav>
+      <div class="footer-links"><a href="https://github.com/migs-enri21">GitHub</a><a href="mailto:miguelenrico.cardenas21@gmail.com">Email</a></div>
+    </div>
+  </footer>
+</body>
+</html>

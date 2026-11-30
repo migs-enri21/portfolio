@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive map for looking up jeepney routes, locations, and fares.">
+  <title>Jeepney Finder | Miguel Enrico B. Cardenas</title>
+  <script>
+    try {
+      const theme = localStorage.getItem('portfolio-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../index.html" aria-label="Miguel Enrico B. Cardenas home"><span class="brand-mark" aria-hidden="true">MEC</span><span>Miguel Enrico Cardenas</span></a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../projects.html" class="current" aria-current="location">Projects</a><a href="../contact.html">Contact</a></nav>
+      <div class="header-tools">
+        <button class="icon-button" type="button" id="theme-toggle" aria-label="Switch color theme" hidden><span aria-hidden="true">&#9790;</span></button>
+        <button class="icon-button menu-button" type="button" id="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" hidden><span aria-hidden="true">&#9776;</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+
+    <article class="case-study green">
+      <header class="page-intro">
+        <a class="back-link" href="../projects.html">Back to Projects</a>
+        <h1>Jeepney Finder</h1><p>An interactive map for looking up jeepney routes, locations, and fares.</p>
+        <dl class="metadata"><div><dt>Project type</dt><dd>Academic team project (web application)</dd></div><div><dt>My role</dt><dd>Frontend development and Mapbox integration</dd></div></dl>
+      </header>
+      <div class="case-body">
+        <section><h2>Project overview</h2><p>Jeepney Finder is a public transportation route-finding application that brings jeepney route, location, and fare information into one interface.</p></section>
+        <section><h2>Purpose</h2><p>Help riders look up relevant routes, locations, and fares when planning a jeepney trip.</p></section>
+        <section><h2>Technologies used</h2><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Mapbox</li></ul></section>
+        <section><h2>Main system features</h2><ul class="detail-list"><li>Interactive Mapbox map</li><li>Jeepney route, location, and fare information</li></ul></section>
+        <section class="contributions panel"><h2>My contributions</h2><h3>Frontend and mapping</h3><ul class="detail-list"><li>Contributed frontend development and interface improvements.</li><li>Integrated Mapbox and worked on how route, location, and fare information appeared in the interface.</li></ul></section>
+        <section><h2>Technical highlights</h2><ul class="detail-list"><li>Mapbox provided the interactive mapping component.</li><li>HTML, CSS, and JavaScript supported the map and the presentation of transportation information.</li></ul></section>
+        <section><h2>Screenshots</h2><div class="shot-grid"><figure><div class="media " data-image="../assets/images/jeepney-finder/route-map.png" data-alt="Mapped jeepney route from SM City Cebu to Ayala Center Cebu with a recommended route and estimated fare"><span class="media-placeholder">Route Map<small>Image pending</small></span></div><figcaption>Route map and fare estimate</figcaption></figure><figure><div class="media " data-image="../assets/images/jeepney-finder/landing-page.png" data-alt="Jeepney Finder landing page introducing route recommendations, fare estimates, and the interactive map"><span class="media-placeholder">Landing Page<small>Image pending</small></span></div><figcaption>Landing Page</figcaption></figure></div></section>
+        <section><h2>Learning outcomes</h2><p>The project gave me practice integrating a mapping library and presenting location and fare information alongside a map.</p></section>
+        <section>
+          <h2>Source code</h2>
+          <p>This is the team repository, created by my teammate Jason Conopio.</p>
+          <p><a class="button" href="https://github.com/JasonWork-work/Jeepney-finder">View team repository on GitHub</a></p>
+        </section>
+        <a class="button" href="../projects.html">Back to Projects</a>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Miguel Enrico B. Cardenas</strong><p>© 2026 · Cebu City, Philippines</p></div>
+      <nav aria-label="Footer navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../projects.html">Projects</a><a href="../contact.html">Contact</a></nav>
+      <div class="footer-links"><a href="https://github.com/migs-enri21">GitHub</a><a href="mailto:miguelenrico.cardenas21@gmail.com">Email</a></div>
+    </div>
+  </footer>
+</body>
+</html>

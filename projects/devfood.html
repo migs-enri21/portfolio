@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A food ordering and management app that grew from a React frontend into a full-stack application.">
+  <title>DevFood | Miguel Enrico B. Cardenas</title>
+  <script>
+    try {
+      const theme = localStorage.getItem('portfolio-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../index.html" aria-label="Miguel Enrico B. Cardenas home"><span class="brand-mark" aria-hidden="true">MEC</span><span>Miguel Enrico Cardenas</span></a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../projects.html" class="current" aria-current="location">Projects</a><a href="../contact.html">Contact</a></nav>
+      <div class="header-tools">
+        <button class="icon-button" type="button" id="theme-toggle" aria-label="Switch color theme" hidden><span aria-hidden="true">&#9790;</span></button>
+        <button class="icon-button menu-button" type="button" id="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" hidden><span aria-hidden="true">&#9776;</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+
+    <article class="case-study amber">
+      <header class="page-intro">
+        <a class="back-link" href="../projects.html">Back to Projects</a>
+        <h1>DevFood</h1><p>A food ordering and management app that grew from a React frontend into a full-stack application.</p>
+        <dl class="metadata"><div><dt>Project type</dt><dd>Academic team project · Alliance 1 and Alliance 2</dd></div><div><dt>Status</dt><dd>Completed</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>My role</dt><dd>Admin Module Developer</dd></div></dl>
+      </header>
+      <div class="case-body">
+        <section><h2>Project overview</h2><p>I was one of 35 students selected for the Alliance Software-sponsored C# Certification Program. DevFood was our final team project. The app supports customer ordering and food service administration. The team started with a frontend-only React application and later integrated a C# ASP.NET Core backend.</p></section>
+        <section><h2>Purpose</h2><p>Support customers from order placement through tracking, and give staff tools to manage orders, menu availability, and sales reporting.</p></section>
+        <section><h2>Technologies used</h2><ul class="tags"><li>React</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Vite</li><li>C#</li><li>ASP.NET Core</li><li>REST APIs</li><li>Git</li><li>GitHub</li></ul></section>
+        <section><h2>Main system features</h2><ul class="detail-list"><li>Customer ordering and order tracking</li><li>Active Orders and order status updates</li><li>Menu editing, stock and availability management, and sales statistics</li></ul></section>
+        <section class="contributions panel"><h2>My contributions</h2><h3>Alliance 1</h3><ul class="detail-list"><li>Built React frontend functionality for customer order placement and tracking.</li><li>Worked on administrative menu management and order status workflows.</li></ul><h3>Alliance 2</h3><ul class="detail-list"><li>Developed Active Orders management and order status updates.</li><li>Worked on the Menu Editor, including item creation, editing, deletion, stock, and availability.</li><li>Built the statistics and sales reporting interface with date-based filtering.</li><li>Integrated administrative features with backend APIs and refactored existing functionality.</li></ul></section>
+        <section><h2>Technical highlights</h2><ul class="detail-list"><li>React moved from mock data to communicating with the ASP.NET Core backend through REST APIs.</li><li>Menu management uses create, read, update, and delete operations. Order states track progress through the order lifecycle.</li><li>The administrative interface uses backend data for sales statistics and date filtering.</li><li>The work involved coordinating frontend and backend changes and refactoring existing team code.</li></ul></section>
+        <section>
+          <h2>Screenshots</h2>
+          <div class="shot-grid">
+            <figure>
+              <div class="media" data-image="../assets/images/devfood/menu-editor.png" data-alt="Menu management table with item categories, prices, and stock controls"><span class="media-placeholder">Menu Editor<small>Image unavailable</small></span></div>
+              <figcaption>Menu Editor</figcaption>
+            </figure>
+            <figure>
+              <div class="media" data-image="../assets/images/devfood/statistics.png" data-alt="Admin dashboard with order totals, a revenue chart, and best-selling items"><span class="media-placeholder">Statistics Dashboard<small>Image unavailable</small></span></div>
+              <figcaption>Statistics Dashboard</figcaption>
+            </figure>
+            <figure>
+              <div class="media" data-image="../assets/images/devfood/customer-ordering.png" data-alt="Customer menu with search, category filtering, and item availability"><span class="media-placeholder">Customer Menu<small>Image unavailable</small></span></div>
+              <figcaption>Customer Menu</figcaption>
+            </figure>
+            <figure>
+              <div class="media" data-image="../assets/images/devfood/active-orders-demo.png" data-alt="DevFood Active Orders with order status controls"><span class="media-placeholder">Active Orders<small>Image unavailable</small></span></div>
+              <figcaption>Active Orders</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section><h2>Learning outcomes</h2><p>I gained experience replacing mock data with API-backed interfaces and maintaining existing React features as the team moved to a full-stack application.</p></section>
+        <section>
+          <h2>Source code</h2>
+          <p>Our project manager, Stephen Perez (maelprz), created the team repository.</p>
+          <p><a class="button" href="https://github.com/maelprz/Alliance-DevFood">View team repository on GitHub</a></p>
+        </section>
+        <a class="button" href="../projects.html">Back to Projects</a>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Miguel Enrico B. Cardenas</strong><p>© 2026 · Cebu City, Philippines</p></div>
+      <nav aria-label="Footer navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../projects.html">Projects</a><a href="../contact.html">Contact</a></nav>
+      <div class="footer-links"><a href="https://github.com/migs-enri21">GitHub</a><a href="mailto:miguelenrico.cardenas21@gmail.com">Email</a></div>
+    </div>
+  </footer>
+</body>
+</html>

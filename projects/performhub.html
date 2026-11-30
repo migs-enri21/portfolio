@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A platform for event organizers to discover performers, manage events, and coordinate bookings.">
+  <title>PerformHub | Miguel Enrico B. Cardenas</title>
+  <script>
+    try {
+      const theme = localStorage.getItem('portfolio-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../index.html" aria-label="Miguel Enrico B. Cardenas home"><span class="brand-mark" aria-hidden="true">MEC</span><span>Miguel Enrico Cardenas</span></a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../projects.html" class="current" aria-current="location">Projects</a><a href="../contact.html">Contact</a></nav>
+      <div class="header-tools">
+        <button class="icon-button" type="button" id="theme-toggle" aria-label="Switch color theme" hidden><span aria-hidden="true">&#9790;</span></button>
+        <button class="icon-button menu-button" type="button" id="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation" hidden><span aria-hidden="true">&#9776;</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+
+    <article class="case-study blue">
+      <header class="page-intro">
+        <a class="back-link" href="../projects.html">Back to Projects</a>
+        <h1>PerformHub</h1><p>A platform for event organizers to discover performers, manage events, and coordinate bookings.</p>
+        <dl class="metadata"><div><dt>Project type</dt><dd>Academic team project (capstone)</dd></div><div><dt>Status</dt><dd>Ongoing</dd></div><div><dt>Year</dt><dd>2026–Present</dd></div><div><dt>My role</dt><dd>Organizer Module Developer and Chapter 2 Documentation Contributor</dd></div></dl>
+      </header>
+      <div class="case-body">
+        <section><h2>Project overview</h2><p>PerformHub connects performers with event organizers. The platform has Performer, Organizer, and Administrator modules. My development work focuses on the Organizer module.</p></section>
+        <section><h2>Purpose</h2><p>Give organizers a place to find performers and keep track of event details, booking requests, contracts, and schedules.</p></section>
+        <section><h2>Technologies used</h2><ul class="tags"><li>Laravel</li><li>PHP</li><li>JavaScript</li><li>Bootstrap</li><li>PostgreSQL</li><li>Supabase</li><li>Supabase Storage</li><li>Git</li><li>GitHub</li><li>Vite</li></ul></section>
+        <section><h2>Main system features</h2><ul class="detail-list"><li>Performer discovery and system-driven recommendations</li><li>Organizer event management with a calendar and notifications</li><li>Booking requests, contract uploads, and booking status tracking</li></ul></section>
+        <section class="contributions panel"><h2>My contributions</h2><h3>Organizer module</h3><ul class="detail-list"><li>Developed the organizer dashboard and news feed, event creation and management, and event status workflows.</li><li>Worked on performer discovery, recommended performers, booking requests, contract uploads, and booking status management.</li><li>Contributed to the organizer calendar, notifications, profile functionality, and database integration.</li></ul><h3>Documentation</h3><ul class="detail-list"><li>Contributed to Chapter 2 system design documentation.</li></ul></section>
+        <section>
+          <h2>Logo design</h2>
+          <p>I designed the PerformHub logo, using a microphone and sound waves to represent live performance.</p>
+          <figure><img src="../assets/images/performhub/logo.png" alt="Purple PerformHub logo with a microphone, sound waves, and a gold star" width="220" loading="lazy" decoding="async"></figure>
+        </section>
+        <section><h2>Technical highlights</h2><ul class="detail-list"><li>Laravel’s Model-View-Controller structure separates request handling, data access, and interface rendering.</li><li>The team migrated from MySQL to Supabase PostgreSQL. Supabase Storage handles uploaded files such as booking contracts.</li><li>Event and booking statuses help organizers track progress. The platform surfaces recommended performers through system logic.</li><li>Git and GitHub supported collaborative development.</li></ul></section>
+        <section><h2>Screenshots</h2><div class="shot-grid">
+          <figure><div class="media" data-image="../assets/images/performhub/landing-page.png" data-alt="PerformHub landing page with options to find performers or join as a performer"><span class="media-placeholder">Landing page<small>Image unavailable</small></span></div><figcaption>Landing page</figcaption></figure>
+          <figure><div class="media" data-image="../assets/images/performhub/organizer-dashboard.png" data-alt="Organizer dashboard with event and booking counts, suggested performers, and notifications"><span class="media-placeholder">Organizer dashboard<small>Image unavailable</small></span></div><figcaption>Organizer dashboard</figcaption></figure>
+          <figure><div class="media" data-image="../assets/images/performhub/events-management.png" data-alt="Organizer event cards with dates, locations, and status filters"><span class="media-placeholder">Events management<small>Image unavailable</small></span></div><figcaption>Events management</figcaption></figure>
+          <figure><div class="media" data-image="../assets/images/performhub/calendar.png" data-alt="Monthly event calendar and Google Calendar connection option"><span class="media-placeholder">Organizer calendar<small>Image unavailable</small></span></div><figcaption>Organizer calendar</figcaption></figure>
+          <figure><div class="media" data-image="../assets/images/performhub/find-performers.png" data-alt="Talent directory with category, specialty, genre, and availability filters"><span class="media-placeholder">Find Performers<small>Image unavailable</small></span></div><figcaption>Find Performers</figcaption></figure>
+        </div></section>
+        <section><h2>Learning outcomes</h2><p>Working on the Organizer module gave me practice connecting interface actions to database records and keeping event and booking states consistent across screens.</p></section>
+        <section>
+          <h2>Source code</h2>
+          <p>I created the GitHub repository for our capstone team.</p>
+          <p><a class="button" href="https://github.com/migs-enri21/PerformHub-Capstone">View team repository on GitHub</a></p>
+        </section>
+        <a class="button" href="../projects.html">Back to Projects</a>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Miguel Enrico B. Cardenas</strong><p>© 2026 · Cebu City, Philippines</p></div>
+      <nav aria-label="Footer navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../projects.html">Projects</a><a href="../contact.html">Contact</a></nav>
+      <div class="footer-links"><a href="https://github.com/migs-enri21">GitHub</a><a href="mailto:miguelenrico.cardenas21@gmail.com">Email</a></div>
+    </div>
+  </footer>
+</body>
+</html>
