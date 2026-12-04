@@ -31,9 +31,22 @@
 
     <header class="page-intro"><h1>Contact</h1><p>I’m open to software development internships, on-the-job training (OJT), and part-time or full-time roles. Reach me by email or connect with me on GitHub.</p></header>
     <div class="contact-grid section">
-      <section class="panel contact-email" id="contact-demo" hidden>
+      <section class="panel contact-details">
+        <h2>Get in touch</h2>
+        <p><a id="email-address" href="mailto:miguelenrico.cardenas21@gmail.com">miguelenrico.cardenas21@gmail.com</a></p>
+        <div class="actions">
+          <a class="button primary" href="mailto:miguelenrico.cardenas21@gmail.com">Send Email</a>
+          <button class="button" id="copy-email" type="button" hidden>Copy email</button>
+        </div>
+        <p id="copy-status" class="copy-status" role="status"></p>
+        <dl class="contact-info">
+          <div><dt>GitHub</dt><dd><a href="https://github.com/migs-enri21">migs-enri21</a></dd></div>
+          <div><dt>Location</dt><dd>Cebu City, Philippines</dd></div>
+        </dl>
+      </section>
+      <section class="panel" id="contact-demo" hidden>
         <h2>Contact form</h2>
-        <p id="form-note">This demo shows a confirmation. To reach me, use the email link below.</p>
+        <p id="form-note">This demo shows a confirmation. To reach me, use the email link in Get in touch.</p>
         <form id="contact-form" class="contact-form" aria-describedby="form-note">
           <label for="contact-name">Name</label>
           <input id="contact-name" name="name" autocomplete="name" required>
@@ -47,13 +60,6 @@
           <button class="button primary" type="submit">Submit</button>
         </form>
       </section>
-      <section class="panel contact-email">
-        <h2>Email</h2><p><a id="email-address" href="mailto:miguelenrico.cardenas21@gmail.com">miguelenrico.cardenas21@gmail.com</a></p>
-        <div class="actions"><a class="button primary" href="mailto:miguelenrico.cardenas21@gmail.com">Send Email</a><button class="button" id="copy-email" type="button" hidden>Copy Email Address</button></div>
-        <p id="copy-status" class="copy-status" role="status"></p>
-      </section>
-      <section class="panel"><h2>GitHub</h2><p>migs-enri21</p><a class="button " href="https://github.com/migs-enri21">Visit GitHub</a></section>
-      <section class="panel"><h2>Location</h2><p>Cebu City, Philippines</p></section>
     </div>
   </main>
   <footer class="site-footer">
