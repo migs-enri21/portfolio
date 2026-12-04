@@ -4,19 +4,23 @@ root.classList.add('js');
 const systemTheme = matchMedia('(prefers-color-scheme: dark)');
 const themeButton = document.querySelector('#theme-toggle');
 
+function currentTheme() {
+  return root.dataset.theme || (systemTheme.matches ? 'dark' : 'light');
+}
+
 function updateThemeButton() {
-  const dark = (root.dataset.theme || (systemTheme.matches ? 'dark' : 'light')) === 'dark';
+  const dark = currentTheme() === 'dark';
   themeButton.firstElementChild.textContent = dark ? '\u2600' : '\u263e';
   themeButton.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
 }
 
 themeButton.addEventListener('click', () => {
-  const next = themeButton.getAttribute('aria-label') === 'Switch to light mode' ? 'light' : 'dark';
+  const next = currentTheme() === 'dark' ? 'light' : 'dark';
   root.dataset.theme = next;
   try {
     localStorage.setItem('portfolio-theme', next);
   } catch {
-    // The current page can still change themes when storage is disabled.
+    // Keep the current theme if storage is blocked.
   }
   updateThemeButton();
 });
@@ -47,49 +51,39 @@ document.addEventListener('keydown', (event) => {
 });
 menuButton.hidden = false;
 
-// Keep unavailable assets as placeholders and load only real images.
-async function availableAsset(url, contentType) {
-  try {
-    const response = await fetch(url, { method: 'HEAD' });
-    return response.ok && response.headers.get('content-type')?.startsWith(contentType);
-  } catch {
-    return false;
-  }
-}
-
-async function loadImage(container) {
-  if (!await availableAsset(container.dataset.image, 'image/')) return;
+// The placeholder stays visible until the image loads.
+function loadImage(container) {
   const image = document.createElement('img');
+  const placeholder = container.firstElementChild;
   image.alt = container.dataset.alt;
   image.loading = container.classList.contains('profile-media') ? 'eager' : 'lazy';
   image.decoding = 'async';
+  image.style.opacity = '0';
+
   image.addEventListener('load', () => {
-    container.firstElementChild.hidden = true;
-  }, { once: true });
-  image.addEventListener('error', () => image.remove(), { once: true });
+    placeholder.hidden = true;
+    image.style.opacity = '';
+  });
+  image.addEventListener('error', () => image.remove());
   image.src = container.dataset.image;
   container.append(image);
 }
 
-const imageSlots = document.querySelectorAll('[data-image]');
-if ('IntersectionObserver' in window) {
-  const imageObserver = new IntersectionObserver((entries) => {
-    entries.forEach(({ target, isIntersecting }) => {
-      if (!isIntersecting) return;
-      imageObserver.unobserve(target);
-      loadImage(target);
-    });
-  }, { rootMargin: '250px' });
-  imageSlots.forEach((slot) => imageObserver.observe(slot));
-} else {
-  imageSlots.forEach(loadImage);
-}
+document.querySelectorAll('[data-image]').forEach(loadImage);
 
 async function showResume() {
   const link = document.querySelector('#resume-download');
-  if (!link || !await availableAsset(link.href, 'application/pdf')) return;
-  link.hidden = false;
-  document.querySelector('#resume-status').hidden = true;
+  if (!link) return;
+
+  try {
+    const response = await fetch(link.href, { method: 'HEAD' });
+    const type = response.headers.get('content-type');
+    if (!response.ok || !type || !type.startsWith('application/pdf')) return;
+    link.hidden = false;
+    document.querySelector('#resume-status').hidden = true;
+  } catch {
+    // Keep the unavailable message if the PDF cannot be checked.
+  }
 }
 
 showResume();
@@ -122,7 +116,7 @@ if (copyButton) {
       try {
         copied = copyWithSelection(address.textContent);
       } catch {
-        // Offer manual copying if browser permissions block both methods.
+        copied = false;
       }
       if (!copied) {
         const selection = window.getSelection();
@@ -138,4 +132,14 @@ if (copyButton) {
     }
     status.textContent = 'Email address copied.';
   });
+}
+
+const contactForm = document.querySelector('#contact-form');
+if (contactForm) {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    alert('Demo submission successful. To contact me, please use the email link.');
+    contactForm.reset();
+  });
+  document.querySelector('#contact-demo').hidden = false;
 }

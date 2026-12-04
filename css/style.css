@@ -1,4 +1,4 @@
-/* Theme tokens and system fallback before JavaScript runs. */
+/* Light colors by default. Dark colors follow below. */
 :root {
   color-scheme: light;
   --background: #fff;
@@ -116,6 +116,19 @@ img { display: block; max-width: 100%; }
 .credential { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 .credential .media, .shot-grid .media { border: 1px solid var(--border); border-radius: .65rem; }
 .document-link { display: inline-block; margin-top: .5rem; }
+.contact-form { display: grid; gap: .5rem; max-width: 34rem; margin-top: 1rem; }
+.contact-form label { font-weight: 650; }
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: .65rem .75rem;
+  border: 1px solid var(--muted);
+  border-radius: .5rem;
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+}
+.contact-form textarea { resize: vertical; }
+.contact-form .button { justify-self: start; margin-top: .5rem; }
 .contact-email { grid-column: 1 / -1; overflow-wrap: anywhere; }
 .contact-grid .button { margin-top: .7rem; }
 .contact-grid .actions .button { margin-top: 0; }

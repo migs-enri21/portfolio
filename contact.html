@@ -31,6 +31,22 @@
 
     <header class="page-intro"><h1>Contact</h1><p>I’m open to software development internships, on-the-job training (OJT), and part-time or full-time roles. Reach me by email or connect with me on GitHub.</p></header>
     <div class="contact-grid section">
+      <section class="panel contact-email" id="contact-demo" hidden>
+        <h2>Contact form</h2>
+        <p id="form-note">This demo shows a confirmation. To reach me, use the email link below.</p>
+        <form id="contact-form" class="contact-form" aria-describedby="form-note">
+          <label for="contact-name">Name</label>
+          <input id="contact-name" name="name" autocomplete="name" required>
+
+          <label for="contact-email">Email</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" required>
+
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="4" required></textarea>
+
+          <button class="button primary" type="submit">Submit</button>
+        </form>
+      </section>
       <section class="panel contact-email">
         <h2>Email</h2><p><a id="email-address" href="mailto:miguelenrico.cardenas21@gmail.com">miguelenrico.cardenas21@gmail.com</a></p>
         <div class="actions"><a class="button primary" href="mailto:miguelenrico.cardenas21@gmail.com">Send Email</a><button class="button" id="copy-email" type="button" hidden>Copy Email Address</button></div>
